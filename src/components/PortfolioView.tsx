@@ -187,6 +187,18 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
                     <span className="text-[var(--accent-secondary)]">
                       &quot;{data.phone}&quot;
                     </span>
+                    {data.ielts && (
+                      <>
+                        ,{"\n  "}
+                        <span className="text-[var(--accent-bright)]">
+                          &quot;ielts&quot;
+                        </span>
+                        :{" "}
+                        <span className="text-[var(--accent-secondary)]">
+                          &quot;{data.ielts.score} ({data.ielts.year})&quot;
+                        </span>
+                      </>
+                    )}
                     {"\n"}
                     <span className="text-[var(--text-muted)]">{"}"}</span>
                   </code>
@@ -388,7 +400,7 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
             ))}
           </div>
 
-          <div className="mt-5 sm:mt-6">
+          <div className="mt-5 space-y-5 sm:mt-6 sm:space-y-6">
             <RetroWindow
               title="EDUCATION.TXT"
               accent="secondary"
@@ -408,6 +420,28 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
                 </span>
               </div>
             </RetroWindow>
+
+            {data.ielts && (
+              <RetroWindow
+                title="ENGLISH_PROFICIENCY.TXT"
+                accent="gold"
+                badge={data.ielts.score}
+              >
+                <div className="flex flex-col justify-between gap-3 p-4 sm:flex-row sm:items-center sm:p-5">
+                  <div>
+                    <h3 className="text-sm font-bold text-[var(--accent-bright)] sm:text-base">
+                      {data.ielts.title}
+                    </h3>
+                    <p className="mt-1 text-xs text-[var(--text-secondary)]">
+                      Overall Score: {data.ielts.score}
+                    </p>
+                  </div>
+                  <span className="w-fit border border-[var(--accent-primary)]/40 bg-[var(--bg-elevated)] px-3 py-1 text-xs font-bold text-[var(--accent-bright)]">
+                    Taken: {data.ielts.year}
+                  </span>
+                </div>
+              </RetroWindow>
+            )}
           </div>
         </section>
 

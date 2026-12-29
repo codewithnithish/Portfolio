@@ -232,10 +232,12 @@ export function getPortfolioData(variant: PortfolioVariant) {
       location: "Coimbatore, India (Open to Bengaluru, Chennai, Hyderabad & Remote)",
       summary:
         "Backend Software Engineer with nearly 3 years of experience building event-driven Java and Spring Boot microservices on Kafka and Azure AKS for FreshX, a SaaS platform managing retail devices. Delivered an 80% latency reduction on critical services, 90% SonarQube test coverage, and practical RAG applications with Spring AI & Ollama.",
-      contactHeadline: "Open to Backend Engineer roles across India.",
+      contactHeadline:
+        "Open to Backend Engineer roles across India.",
       contactDescription:
         "Available for Backend Software Engineer and Distributed Systems roles across India (Bengaluru, Chennai, Hyderabad, Coimbatore, or Remote). Reach out via email, phone, or the links below.",
       terminalTarget: "India (Bengaluru / Chennai / Hyderabad / Remote)",
+      ielts: null as { title: string; score: string; year: string } | null,
     };
   }
 
@@ -246,10 +248,16 @@ export function getPortfolioData(variant: PortfolioVariant) {
     location: "Coimbatore, India → Relocating to Europe",
     summary:
       "Backend Software Engineer with nearly 3 years of experience building event-driven Java and Spring Boot microservices on Kafka and Azure AKS for FreshX, a SaaS platform that manages retail devices. Cut a critical service operation by 80%, delivered zero-defect remote browser access, and maintain 90% SonarQube test coverage. Ready to relocate to the EU with visa sponsorship.",
-    contactHeadline: "Relocating to Europe — let's build resilient backend systems.",
+    contactHeadline:
+      "Relocating to Europe — let's build resilient backend systems.",
     contactDescription:
       "Open to Backend Software Engineer roles in the EU and abroad with visa sponsorship. Reach out directly via email, phone, or connect on GitHub and LinkedIn.",
     terminalTarget: "EU / International (Visa Sponsorship)",
+    ielts: {
+      title: "IELTS English Proficiency",
+      score: "Band 7.0",
+      year: "2026",
+    } as { title: string; score: string; year: string } | null,
   };
 }
 
