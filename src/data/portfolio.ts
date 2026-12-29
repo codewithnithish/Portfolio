@@ -41,7 +41,7 @@ const sharedData = {
   email: "Nithishineu@gmail.com",
   phone: "+91 6382504073",
   github: "https://github.com/codewithnithish",
-  linkedin: "https://linkedin.com/in/nithishanandb",
+  linkedin: "https://www.linkedin.com/in/nithishanand/",
   resumePath: "/resume.pdf",
   metrics: [
     {
