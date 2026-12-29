@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, Press_Start_2P } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { portfolioData } from "@/data/portfolio";
 
@@ -37,6 +38,7 @@ export default function RootLayout({
     >
       <body className="min-h-full bg-[#0b0a09] text-[#f5efe4] selection:bg-[#d4af37] selection:text-[#0b0a09]">
         {children}
+        <Analytics />
       </body>
     </html>
   );

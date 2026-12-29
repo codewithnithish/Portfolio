@@ -10,6 +10,7 @@ import { Navbar } from "@/components/Navbar";
 import { CopyButton } from "@/components/CopyButton";
 import { RetroWindow } from "@/components/RetroWindow";
 import { GitHubIcon, LinkedInIcon } from "@/components/SocialIcons";
+import { TrackedResumeLink } from "@/components/TrackedResumeLink";
 import { getPortfolioData, type PortfolioVariant } from "@/data/portfolio";
 
 export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
@@ -72,15 +73,15 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
                     VIEW PROJECTS
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
-                  <a
+                  <TrackedResumeLink
                     href={data.resumePath}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    variant={variant}
+                    location="hero"
                     className="retro-btn inline-flex items-center gap-2 border border-[var(--accent-primary)]/60 bg-[var(--accent-primary)]/10 px-4 py-2.5 text-xs font-bold text-[var(--accent-bright)] hover:bg-[var(--accent-primary)]/20"
                   >
                     <Download className="h-4 w-4" />
                     RESUME.PDF
-                  </a>
+                  </TrackedResumeLink>
                   <a
                     href={data.github}
                     target="_blank"
@@ -495,10 +496,10 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
 
-                <a
+                <TrackedResumeLink
                   href={data.resumePath}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  variant={variant}
+                  location="contact"
                   className="retro-btn flex items-center justify-between border border-[var(--accent-primary)]/50 bg-[var(--accent-primary)]/10 px-3.5 py-2.5 text-xs font-bold text-[var(--accent-bright)] hover:bg-[var(--accent-primary)]/20"
                 >
                   <span className="flex items-center gap-2.5">
@@ -506,7 +507,7 @@ export function PortfolioView({ variant }: { variant: PortfolioVariant }) {
                     Download Resume (PDF)
                   </span>
                   <ArrowUpRight className="h-4 w-4" />
-                </a>
+                </TrackedResumeLink>
               </div>
             </div>
           </RetroWindow>

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, FileText } from "lucide-react";
 import { portfolioData, type PortfolioVariant } from "@/data/portfolio";
+import { TrackedResumeLink } from "@/components/TrackedResumeLink";
 
 const navLinks = [
   { label: "ABOUT", href: "#about" },
@@ -39,15 +40,15 @@ export function Navbar({ variant = "abroad" }: { variant?: PortfolioVariant }) {
               [{link.label}]
             </a>
           ))}
-          <a
+          <TrackedResumeLink
             href={portfolioData.resumePath}
-            target="_blank"
-            rel="noopener noreferrer"
+            variant={variant}
+            location="navbar"
             className="retro-btn inline-flex items-center gap-1.5 border border-[var(--accent-bright)] bg-[var(--accent-primary)] px-3.5 py-1.5 text-xs font-bold text-[var(--bg-page)] hover:bg-[var(--accent-bright)]"
           >
             <FileText className="h-3.5 w-3.5" />
             RESUME.PDF
-          </a>
+          </TrackedResumeLink>
         </nav>
 
         <button
@@ -73,16 +74,16 @@ export function Navbar({ variant = "abroad" }: { variant?: PortfolioVariant }) {
                 &gt; {link.label}
               </a>
             ))}
-            <a
+            <TrackedResumeLink
               href={portfolioData.resumePath}
-              target="_blank"
-              rel="noopener noreferrer"
+              variant={variant}
+              location="navbar"
               onClick={() => setOpen(false)}
               className="retro-btn mt-1 inline-flex w-fit items-center gap-1.5 border border-[var(--accent-bright)] bg-[var(--accent-primary)] px-3.5 py-1.5 text-xs font-bold text-[var(--bg-page)]"
             >
               <FileText className="h-3.5 w-3.5" />
               RESUME.PDF
-            </a>
+            </TrackedResumeLink>
           </div>
         </div>
       )}
